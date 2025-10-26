@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>BetOven - Dashboard</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <!-- Custom Title Bar -->
+    <!-- <div class="title-bar">
+      <div class="title-bar-content">
+        <div class="title-bar-title">BetOven</div>
+        <div class="title-bar-controls">
+          <button class="title-bar-btn minimize-btn" id="minimizeBtn">−</button>
+          <button class="title-bar-btn maximize-btn" id="maximizeBtn">□</button>
+          <button class="title-bar-btn close-btn" id="closeBtn">×</button>
+        </div>
+      </div>
+    </div> -->
+
+    <!-- Top Section - Bright Blue Header -->
+    <div class="top-section">
+      <!-- Left Side -->
+      <div class="left-section">
+        <button class="logout-btn" id="logoutBtn">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="M9 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H9"
+              stroke="#1E90FF"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M16 17L21 12L16 7"
+              stroke="#1E90FF"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M21 12H9"
+              stroke="#1E90FF"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Center Area - Main Control Panel -->
+      <div class="center-section">
+        <!-- Dropdown and Action Buttons Row -->
+
+        <div class="control-row">
+          <button class="action-btn" id="addBtn" title="Add">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M12 5V19M5 12H19"
+                stroke="#1E90FF"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <div class="dropdown-container">
+            <select class="dropdown" id="profileDropdown">
+              <option value="hbb">hbb</option>
+            </select>
+          </div>
+
+          <div class="action-buttons">
+            <button class="action-btn" id="deleteBtn" title="Delete">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M3 6H5H21"
+                  stroke="#1E90FF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M8 6V4C8 3.46957 8.21071 2.96086 8.58579 2.58579C8.96086 2.21071 9.46957 2 10 2H14C14.5304 2 15.0391 2.21071 15.4142 2.58579C15.7893 2.96086 16 3.46957 16 4V6M19 6V20C19 20.5304 18.7893 21.0391 18.4142 21.4142C18.0391 21.7893 17.5304 22 17 22H7C6.46957 22 5.96086 21.7893 5.58579 21.4142C5.21071 21.0391 5 20.5304 5 20V6H19Z"
+                  stroke="#1E90FF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <button class="action-btn" id="uploadBtn" title="Upload">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M18 10L12 4L6 10"
+                  stroke="#1E90FF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M12 4V15"
+                  stroke="#1E90FF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M21 15V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V15"
+                  stroke="#1E90FF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+            <button class="action-btn" id="rotateBtn" title="Rotate/Undo">
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <path
+                  d="M1 4V10H7"
+                  stroke="#1E90FF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M23 20V14H17"
+                  stroke="#1E90FF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+                <path
+                  d="M20.49 9C19.9828 7.56612 19.1209 6.2854 17.9845 5.27543C16.8481 4.26546 15.4745 3.55976 13.9917 3.22426C12.5089 2.88876 10.9652 2.934 9.50428 3.35677C8.04334 3.77955 6.71301 4.56545 5.64 5.64L1 10M23 14L18.36 18.36C17.287 19.4346 15.9567 20.2204 14.4957 20.6432C13.0348 21.066 11.4911 21.1112 10.0083 20.7757C8.52547 20.4402 7.1519 19.7345 6.01547 18.7246C4.87904 17.7146 4.01717 16.4339 3.51 15"
+                  stroke="#1E90FF"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Start and Save Buttons Row -->
+        <div class="button-row">
+          <button class="start-btn" id="startBtn">Start</button>
+          <button class="save-btn" id="saveBtn">
+            <svg
+              width="16"
+              height="16"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M19 21H5C4.46957 21 3.96086 20.7893 3.58579 20.4142C3.21071 20.0391 3 19.5304 3 19V5C3 4.46957 3.21071 3.96086 3.58579 3.58579C3.96086 3.21071 4.46957 3 5 3H16L21 8V19C21 19.5304 20.7893 20.0391 20.4142 20.4142C20.0391 20.7893 19.5304 21 19 21Z"
+                stroke="#1E90FF"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M17 21V13H7V21"
+                stroke="#1E90FF"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M7 3V8H15"
+                stroke="#1E90FF"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Status Information -->
+        <div class="status-info">
+          <div class="status-item">
+            <div class="status-indicator stopped"></div>
+            <span>Stopped</span>
+          </div>
+          <div class="status-item">
+            <span>v12.70</span>
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M1 4V10H7"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M23 20V14H17"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M20.49 9C19.9828 7.56612 19.1209 6.2854 17.9845 5.27543C16.8481 4.26546 15.4745 3.55976 13.9917 3.22426C12.5089 2.88876 10.9652 2.934 9.50428 3.35677C8.04334 3.77955 6.71301 4.56545 5.64 5.64L1 10M23 14L18.36 18.36C17.287 19.4346 15.9567 20.2204 14.4957 20.6432C13.0348 21.066 11.4911 21.1112 10.0083 20.7757C8.52547 20.4402 7.1519 19.7345 6.01547 18.7246C4.87904 17.7146 4.01717 16.4339 3.51 15"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+          <div class="status-item">
+            <span>2500</span>
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M1 4V10H7"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M23 20V14H17"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M20.49 9C19.9828 7.56612 19.1209 6.2854 17.9845 5.27543C16.8481 4.26546 15.4745 3.55976 13.9917 3.22426C12.5089 2.88876 10.9652 2.934 9.50428 3.35677C8.04334 3.77955 6.71301 4.56545 5.64 5.64L1 10M23 14L18.36 18.36C17.287 19.4346 15.9567 20.2204 14.4957 20.6432C13.0348 21.066 11.4911 21.1112 10.0083 20.7757C8.52547 20.4402 7.1519 19.7345 6.01547 18.7246C4.87904 17.7146 4.01717 16.4339 3.51 15"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="right-section">
+        <button class="small-btn" id="itBtn">IT</button>
+        <button class="small-btn" id="helpBtn">
+          <svg
+            width="14"
+            height="14"
+            viewBox="0 0 24 24"
+            fill="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <circle cx="12" cy="12" r="10" stroke="#1E90FF" stroke-width="2" />
+            <path
+              d="M9.09 9C9.3251 8.33167 9.78915 7.76811 10.4 7.40913C11.0108 7.05016 11.7289 6.91894 12.4272 7.03871C13.1255 7.15849 13.7588 7.52152 14.2151 8.06353C14.6713 8.60553 14.9211 9.29152 14.92 10C14.92 12 11.92 13 11.92 13"
+              stroke="#1E90FF"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M12 17H12.01"
+              stroke="#1E90FF"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Tabs Section - Light Blue Navigation -->
+    <div class="tabs-section">
+      <div class="tab active" data-tab="stats">Stats</div>
+      <div class="tab" data-tab="history">History</div>
+      <div class="tab" data-tab="activity">Activity</div>
+      <div class="tab" data-tab="bookies">Bookies</div>
+      <div class="tab" data-tab="schedules">Schedules</div>
+      <div class="tab" data-tab="proxies">Proxies</div>
+    </div>
+
+    <!-- Main Content Area -->
+    <div class="main-content">
+      <!-- Tab Content Container -->
+      <div class="tab-content-container">
+        <!-- Stats Tab Content -->
+        <div class="tab-content active" id="stats-content">
+          <div class="table-section">
+            <div class="table-header">
+              <div class="table-cell">Bookies</div>
+              <div class="table-cell">State</div>
+              <div class="table-cell">Balance</div>
+              <div class="table-cell">Benefits</div>
+              <div class="table-cell">Surebets</div>
+              <div class="table-cell">Singlebets</div>
+              <div class="table-cell">Valuebets</div>
+            </div>
+            <div class="table-body">
+              <div class="table-row">
+                <div class="table-cell">Bet365</div>
+                <div class="table-cell">
+                  <span class="status-badge active">Active</span>
+                </div>
+                <div class="table-cell">€1,250.50</div>
+                <div class="table-cell">€45.20</div>
+                <div class="table-cell">12</div>
+                <div class="table-cell">8</div>
+                <div class="table-cell">3</div>
+              </div>
+              <div class="table-row">
+                <div class="table-cell">William Hill</div>
+                <div class="table-cell">
+                  <span class="status-badge active">Active</span>
+                </div>
+                <div class="table-cell">€890.75</div>
+                <div class="table-cell">€32.10</div>
+                <div class="table-cell">7</div>
+                <div class="table-cell">5</div>
+                <div class="table-cell">2</div>
+              </div>
+              <div class="table-row">
+                <div class="table-cell">Paddy Power</div>
+                <div class="table-cell">
+                  <span class="status-badge inactive">Inactive</span>
+                </div>
+                <div class="table-cell">€0.00</div>
+                <div class="table-cell">€0.00</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">0</div>
+              </div>
+              <div class="table-row">
+                <div class="table-cell">Betfair</div>
+                <div class="table-cell">
+                  <span class="status-badge active">Active</span>
+                </div>
+                <div class="table-cell">€2,100.25</div>
+                <div class="table-cell">€78.90</div>
+                <div class="table-cell">15</div>
+                <div class="table-cell">12</div>
+                <div class="table-cell">5</div>
+              </div>
+              <div class="table-row">
+                <div class="table-cell">Unibet</div>
+                <div class="table-cell">
+                  <span class="status-badge warning">Warning</span>
+                </div>
+                <div class="table-cell">€150.00</div>
+                <div class="table-cell">€5.50</div>
+                <div class="table-cell">2</div>
+                <div class="table-cell">1</div>
+                <div class="table-cell">0</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="table-section">
+            <div class="section-header">
+              <button class="reset-btn">Reset</button>
+              <h3>Active Bookies Notifications</h3>
+            </div>
+            <div class="table-header">
+              <div class="table-cell">Bookies</div>
+              <div class="table-cell">Avg attempt delay(s)</div>
+              <div class="table-cell">Avg bet delay(s)</div>
+              <div class="table-cell">Not logged</div>
+              <div class="table-cell">No money</div>
+              <div class="table-cell">Stake limit in config</div>
+              <div class="table-cell">Stake limit in bookie</div>
+              <div class="table-cell">Account problem</div>
+              <div class="table-cell">Last failed attempt</div>
+            </div>
+            <div class="table-body">
+              <div class="table-row">
+                <div class="table-cell">Bet365</div>
+                <div class="table-cell">2.3s</div>
+                <div class="table-cell">1.8s</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">€500</div>
+                <div class="table-cell">€1,000</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">-</div>
+              </div>
+              <div class="table-row">
+                <div class="table-cell">William Hill</div>
+                <div class="table-cell">3.1s</div>
+                <div class="table-cell">2.2s</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">1</div>
+                <div class="table-cell">€300</div>
+                <div class="table-cell">€750</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">2h ago</div>
+              </div>
+              <div class="table-row">
+                <div class="table-cell">Betfair</div>
+                <div class="table-cell">1.9s</div>
+                <div class="table-cell">1.5s</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">€1,000</div>
+                <div class="table-cell">€2,500</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">-</div>
+              </div>
+              <div class="table-row">
+                <div class="table-cell">Unibet</div>
+                <div class="table-cell">4.2s</div>
+                <div class="table-cell">3.1s</div>
+                <div class="table-cell">2</div>
+                <div class="table-cell">0</div>
+                <div class="table-cell">€200</div>
+                <div class="table-cell">€500</div>
+                <div class="table-cell">1</div>
+                <div class="table-cell">30m ago</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- History Tab Content -->
+        <div class="tab-content" id="history-content">
+          <div class="placeholder-content">
+            <h2>History Data</h2>
+            <p>History data goes here</p>
+          </div>
+        </div>
+
+        <!-- Activity Tab Content -->
+        <div class="tab-content" id="activity-content">
+          <div class="placeholder-content">
+            <h2>Activity Data</h2>
+            <p>Activity data goes here</p>
+          </div>
+        </div>
+
+        <!-- Bookies Tab Content -->
+        <div class="tab-content" id="bookies-content">
+          <div class="placeholder-content">
+            <h2>Bookies Data</h2>
+            <p>Bookies data goes here</p>
+          </div>
+        </div>
+
+        <!-- Schedules Tab Content -->
+        <div class="tab-content" id="schedules-content">
+          <div class="placeholder-content">
+            <h2>Schedules Data</h2>
+            <p>Schedules data goes here</p>
+          </div>
+        </div>
+
+        <!-- Proxies Tab Content -->
+        <div class="tab-content" id="proxies-content">
+          <div class="placeholder-content">
+            <h2>Proxies Data</h2>
+            <p>Proxies data goes here</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="dashboard.js"></script>
+  </body>
+</html>

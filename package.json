@@ -1,0 +1,44 @@
+{
+  "name": "betoven",
+  "version": "1.0.0",
+  "description": "Automated Arbitrage Betting Application",
+  "main": "main.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "build": "electron-builder",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "betting",
+    "arbitrage",
+    "automation",
+    "electron"
+  ],
+  "author": "BetOven Team",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^38.4.0",
+    "electron-builder": "^24.6.4"
+  },
+  "build": {
+    "appId": "com.betoven.app",
+    "productName": "BetOven",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!node_modules/**/*",
+      "!dist/**/*"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.ico"
+    }
+  }
+}
