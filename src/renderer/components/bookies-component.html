@@ -1,0 +1,1857 @@
+<!-- Bookies Tab Component -->
+<div class="bookies-component">
+  <div class="bookies-panel">
+    <!-- Search Bar -->
+    <div class="search-section">
+      <div class="search-container">
+        <input
+          type="text"
+          class="search-input"
+          placeholder="Search for a bookie"
+          id="bookieSearchInput"
+        />
+        <div class="search-icons">
+          <button
+            class="search-icon clear-icon"
+            id="clearSearchBtn"
+            title="Clear search"
+          >
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M18 6L6 18M6 6L18 18"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <button
+            class="search-icon toggle-icon"
+            id="toggleViewBtn"
+            title="Toggle view"
+          >
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <rect
+                x="3"
+                y="3"
+                width="7"
+                height="7"
+                stroke="#666"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <rect
+                x="14"
+                y="3"
+                width="7"
+                height="7"
+                stroke="#666"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <rect
+                x="3"
+                y="14"
+                width="7"
+                height="7"
+                stroke="#666"
+                stroke-width="1.5"
+                fill="none"
+              />
+              <rect
+                x="14"
+                y="14"
+                width="7"
+                height="7"
+                stroke="#666"
+                stroke-width="1.5"
+                fill="none"
+              />
+            </svg>
+          </button>
+          <button class="search-icon help-icon" id="helpBtn" title="Help">
+            <svg
+              width="14"
+              height="14"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <circle
+                cx="12"
+                cy="12"
+                r="10"
+                stroke="#0078d7"
+                stroke-width="2"
+                fill="#0078d7"
+              />
+              <path
+                d="M9.09 9C9.3251 8.33167 9.78915 7.76811 10.4 7.40913C11.0108 7.05016 11.7289 6.91894 12.4272 7.03871C13.1255 7.15849 13.7588 7.52152 14.2151 8.06353C14.6713 8.60553 14.9211 9.29152 14.92 10C14.92 12 11.92 13 11.92 13"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M12 17H12.01"
+                stroke="white"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bookmakers List -->
+    <div class="bookmakers-list">
+      <!-- 1XBETIT -->
+      <div class="bookmaker-item" data-bookmaker-id="1xbetit">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">1XBETIT</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under 1XBETIT -->
+        <div class="sports-list">
+          <!-- Futsal -->
+          <div class="sport-item" data-sport-id="futsal">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Futsal</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Futsal -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over Under Team 1</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over Under Team 2</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">To Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">European Handicap</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">1-X-2</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Total Over Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Even Odd Team 1</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over Under Corners</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Double Chance</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Even Odd Team 2</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over Under Corners Team 1</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Asian Handicap</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over Under Corners Team 2</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Even Odd</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tennis -->
+          <div class="sport-item" data-sport-id="tennis">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Tennis</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Tennis -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Set Betting</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Total Games</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Handicap</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Basketball -->
+          <div class="sport-item" data-sport-id="basketball">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Basketball</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Basketball -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Moneyline</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Spread</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Total</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Player Props</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Badminton -->
+          <div class="sport-item" data-sport-id="badminton">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Badminton</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Badminton -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Set Betting</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Total Points</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 888SPORTIT -->
+      <div class="bookmaker-item" data-bookmaker-id="888sportit">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">888SPORTIT</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under 888SPORTIT -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ADMIRALBETIT -->
+      <div class="bookmaker-item" data-bookmaker-id="admiralfit">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">ADMIRALBETIT</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under ADMIRALBETIT -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BET365 -->
+      <div class="bookmaker-item" data-bookmaker-id="bet365">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">BET365</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under BET365 -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BETFAIR -->
+      <div class="bookmaker-item" data-bookmaker-id="betfair">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">BETFAIR</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under BETFAIR -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BETWAY -->
+      <div class="bookmaker-item" data-bookmaker-id="betway">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">BETWAY</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under BETWAY -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOVADA -->
+      <div class="bookmaker-item" data-bookmaker-id="bovada">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">BOVADA</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under BOVADA -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- DAFABET -->
+      <div class="bookmaker-item" data-bookmaker-id="dafabet">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">DAFABET</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under DAFABET -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERWETTEN -->
+      <div class="bookmaker-item" data-bookmaker-id="interwetten">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">INTERWETTEN</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under INTERWETTEN -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- LEONBET -->
+      <div class="bookmaker-item" data-bookmaker-id="leonbet">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">LEONBET</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under LEONBET -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MARATHONBET -->
+      <div class="bookmaker-item" data-bookmaker-id="marathonbet">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">MARATHONBET</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under MARATHONBET -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PINNACLE -->
+      <div class="bookmaker-item" data-bookmaker-id="pinnacle">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">PINNACLE</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under PINNACLE -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SISAL -->
+      <div class="bookmaker-item" data-bookmaker-id="sisal">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">SISAL</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under SISAL -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SNAI -->
+      <div class="bookmaker-item" data-bookmaker-id="snai">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">SNAI</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under SNAI -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- UNIBET -->
+      <div class="bookmaker-item" data-bookmaker-id="unibet">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">UNIBET</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under UNIBET -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- WILLIAMHILL -->
+      <div class="bookmaker-item" data-bookmaker-id="williamhill">
+        <div class="bookmaker-row">
+          <button class="dropdown-btn">
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M9 18L15 12L9 6"
+                stroke="#0078d7"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </button>
+          <span class="bookmaker-name">WILLIAMHILL</span>
+          <div class="status-buttons">
+            <button class="status-btn c-btn">C</button>
+            <button class="status-btn s-btn">S</button>
+            <button class="status-btn p-btn">P</button>
+          </div>
+          <label class="checkbox-container">
+            <input type="checkbox" checked />
+            <span class="checkmark"></span>
+          </label>
+          <button class="action-icon settings-icon" title="Settings">⚙️</button>
+          <button class="action-icon user-icon" title="Profile">👤</button>
+        </div>
+
+        <!-- Sports under WILLIAMHILL -->
+        <div class="sports-list">
+          <!-- Football -->
+          <div class="sport-item" data-sport-id="football">
+            <div class="sport-row">
+              <button class="dropdown-btn">
+                <svg
+                  width="12"
+                  height="12"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M9 18L15 12L9 6"
+                    stroke="#666"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </button>
+              <span class="sport-name">Football</span>
+              <label class="checkbox-container">
+                <input type="checkbox" checked />
+                <span class="checkmark"></span>
+              </label>
+            </div>
+
+            <!-- Betting Categories under Football -->
+            <div class="betting-categories">
+              <div class="categories-grid">
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Match Winner</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Over/Under</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Both Teams Score</span>
+                </label>
+                <label class="category-item">
+                  <input type="checkbox" checked />
+                  <span class="checkmark"></span>
+                  <span class="category-label">Correct Score</span>
+                </label>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

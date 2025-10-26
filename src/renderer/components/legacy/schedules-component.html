@@ -1,0 +1,185 @@
+<!-- Schedules Tab Component -->
+<div class="schedules-component">
+  <div class="schedules-header">
+    <div class="schedules-controls">
+      <button class="add-schedule-btn" id="addScheduleBtn">Add Schedule</button>
+      <button class="import-btn" id="importBtn">Import</button>
+      <button class="export-btn" id="exportSchedulesBtn">Export</button>
+    </div>
+    <div class="schedules-filters">
+      <select class="filter-select" id="statusFilter">
+        <option value="all">All Status</option>
+        <option value="active">Active</option>
+        <option value="paused">Paused</option>
+        <option value="completed">Completed</option>
+      </select>
+      <select class="filter-select" id="typeFilter">
+        <option value="all">All Types</option>
+        <option value="betting">Betting</option>
+        <option value="monitoring">Monitoring</option>
+        <option value="maintenance">Maintenance</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="schedules-list">
+    <div class="schedule-item active">
+      <div class="schedule-header">
+        <div class="schedule-info">
+          <h4 class="schedule-name">Daily Arbitrage Scan</h4>
+          <span class="schedule-type">Betting</span>
+        </div>
+        <div class="schedule-status">
+          <span class="status-badge active">Active</span>
+        </div>
+        <div class="schedule-actions">
+          <button class="action-btn edit-btn" title="Edit">✏️</button>
+          <button class="action-btn pause-btn" title="Pause">⏸️</button>
+          <button class="action-btn delete-btn" title="Delete">🗑️</button>
+        </div>
+      </div>
+      <div class="schedule-details">
+        <div class="detail-row">
+          <span class="detail-label">Frequency:</span>
+          <span class="detail-value">Every 5 minutes</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Next Run:</span>
+          <span class="detail-value">14:35:00</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Last Run:</span>
+          <span class="detail-value">14:30:00</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Bookies:</span>
+          <span class="detail-value">Bet365, William Hill, Betfair</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="schedule-item active">
+      <div class="schedule-header">
+        <div class="schedule-info">
+          <h4 class="schedule-name">Balance Check</h4>
+          <span class="schedule-type">Monitoring</span>
+        </div>
+        <div class="schedule-status">
+          <span class="status-badge active">Active</span>
+        </div>
+        <div class="schedule-actions">
+          <button class="action-btn edit-btn" title="Edit">✏️</button>
+          <button class="action-btn pause-btn" title="Pause">⏸️</button>
+          <button class="action-btn delete-btn" title="Delete">🗑️</button>
+        </div>
+      </div>
+      <div class="schedule-details">
+        <div class="detail-row">
+          <span class="detail-label">Frequency:</span>
+          <span class="detail-value">Every 30 minutes</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Next Run:</span>
+          <span class="detail-value">15:00:00</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Last Run:</span>
+          <span class="detail-value">14:30:00</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Threshold:</span>
+          <span class="detail-value">€50 minimum</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="schedule-item paused">
+      <div class="schedule-header">
+        <div class="schedule-info">
+          <h4 class="schedule-name">Weekly Report</h4>
+          <span class="schedule-type">Reporting</span>
+        </div>
+        <div class="schedule-status">
+          <span class="status-badge paused">Paused</span>
+        </div>
+        <div class="schedule-actions">
+          <button class="action-btn edit-btn" title="Edit">✏️</button>
+          <button class="action-btn resume-btn" title="Resume">▶️</button>
+          <button class="action-btn delete-btn" title="Delete">🗑️</button>
+        </div>
+      </div>
+      <div class="schedule-details">
+        <div class="detail-row">
+          <span class="detail-label">Frequency:</span>
+          <span class="detail-value">Every Monday at 09:00</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Next Run:</span>
+          <span class="detail-value">Paused</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Last Run:</span>
+          <span class="detail-value">2024-01-08 09:00</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Recipients:</span>
+          <span class="detail-value">admin@betoven.com</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="schedule-item completed">
+      <div class="schedule-header">
+        <div class="schedule-info">
+          <h4 class="schedule-name">Database Backup</h4>
+          <span class="schedule-type">Maintenance</span>
+        </div>
+        <div class="schedule-status">
+          <span class="status-badge completed">Completed</span>
+        </div>
+        <div class="schedule-actions">
+          <button class="action-btn edit-btn" title="Edit">✏️</button>
+          <button class="action-btn duplicate-btn" title="Duplicate">📋</button>
+          <button class="action-btn delete-btn" title="Delete">🗑️</button>
+        </div>
+      </div>
+      <div class="schedule-details">
+        <div class="detail-row">
+          <span class="detail-label">Frequency:</span>
+          <span class="detail-value">Daily at 02:00</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Next Run:</span>
+          <span class="detail-value">Completed</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Last Run:</span>
+          <span class="detail-value">2024-01-15 02:00</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Storage:</span>
+          <span class="detail-value">Cloud Storage</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="schedules-summary">
+    <div class="summary-card">
+      <h4>Total Schedules</h4>
+      <span class="summary-value">12</span>
+    </div>
+    <div class="summary-card">
+      <h4>Active</h4>
+      <span class="summary-value">8</span>
+    </div>
+    <div class="summary-card">
+      <h4>Paused</h4>
+      <span class="summary-value">3</span>
+    </div>
+    <div class="summary-card">
+      <h4>Completed</h4>
+      <span class="summary-value">1</span>
+    </div>
+  </div>
+</div>

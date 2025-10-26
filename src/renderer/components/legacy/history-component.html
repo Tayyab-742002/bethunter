@@ -1,0 +1,89 @@
+<!-- History Tab Component -->
+<div class="history-component">
+  <div class="history-header">
+    <div class="history-controls">
+      <button class="filter-btn" id="dateFilterBtn">Date Filter</button>
+      <button class="export-btn" id="exportBtn">Export</button>
+      <button class="refresh-btn" id="refreshBtn">Refresh</button>
+    </div>
+    <div class="history-search">
+      <input type="text" class="search-input" placeholder="Search history..." />
+    </div>
+  </div>
+
+  <div class="history-table">
+    <div class="table-header">
+      <div class="table-cell">Date</div>
+      <div class="table-cell">Bookie</div>
+      <div class="table-cell">Event</div>
+      <div class="table-cell">Bet Type</div>
+      <div class="table-cell">Stake</div>
+      <div class="table-cell">Odds</div>
+      <div class="table-cell">Result</div>
+      <div class="table-cell">Profit/Loss</div>
+    </div>
+    <div class="table-body">
+      <div class="table-row">
+        <div class="table-cell">2024-01-15</div>
+        <div class="table-cell">Bet365</div>
+        <div class="table-cell">Arsenal vs Chelsea</div>
+        <div class="table-cell">Over 2.5</div>
+        <div class="table-cell">€100</div>
+        <div class="table-cell">1.85</div>
+        <div class="table-cell">
+          <span class="result-badge win">Win</span>
+        </div>
+        <div class="table-cell">
+          <span class="profit positive">+€85</span>
+        </div>
+      </div>
+      <div class="table-row">
+        <div class="table-cell">2024-01-14</div>
+        <div class="table-cell">William Hill</div>
+        <div class="table-cell">Liverpool vs Man City</div>
+        <div class="table-cell">Both Teams Score</div>
+        <div class="table-cell">€50</div>
+        <div class="table-cell">1.75</div>
+        <div class="table-cell">
+          <span class="result-badge loss">Loss</span>
+        </div>
+        <div class="table-cell">
+          <span class="profit negative">-€50</span>
+        </div>
+      </div>
+      <div class="table-row">
+        <div class="table-cell">2024-01-13</div>
+        <div class="table-cell">Betfair</div>
+        <div class="table-cell">Tottenham vs Brighton</div>
+        <div class="table-cell">Asian Handicap</div>
+        <div class="table-cell">€75</div>
+        <div class="table-cell">1.90</div>
+        <div class="table-cell">
+          <span class="result-badge win">Win</span>
+        </div>
+        <div class="table-cell">
+          <span class="profit positive">+€67.50</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="history-summary">
+    <div class="summary-card">
+      <h4>Total Bets</h4>
+      <span class="summary-value">247</span>
+    </div>
+    <div class="summary-card">
+      <h4>Win Rate</h4>
+      <span class="summary-value">68.4%</span>
+    </div>
+    <div class="summary-card">
+      <h4>Total Profit</h4>
+      <span class="summary-value positive">+€2,450</span>
+    </div>
+    <div class="summary-card">
+      <h4>ROI</h4>
+      <span class="summary-value positive">+12.3%</span>
+    </div>
+  </div>
+</div>

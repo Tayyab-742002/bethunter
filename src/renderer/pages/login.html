@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>BetOven</title>
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="../styles/login.css" />
   </head>
   <body>
     <div class="login-container">
@@ -23,6 +23,7 @@
               class="input-field username-field"
               required
             />
+            <div class="error-message" style="display: none"></div>
           </div>
 
           <div class="input-group">
@@ -34,13 +35,16 @@
               class="input-field password-field"
               required
             />
+            <div class="error-message" style="display: none"></div>
           </div>
 
-          <button type="submit" class="login-button">Log in</button>
+          <button type="submit" class="login-button" id="loginButton">
+            Log in
+          </button>
         </form>
       </div>
     </div>
 
-    <script src="renderer.js"></script>
+    <script src="login.js"></script>
   </body>
 </html>

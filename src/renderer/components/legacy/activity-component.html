@@ -1,0 +1,129 @@
+<!-- Activity Tab Component -->
+<div class="activity-component">
+  <div class="activity-header">
+    <div class="activity-filters">
+      <select class="filter-select" id="activityTypeFilter">
+        <option value="all">All Activities</option>
+        <option value="bets">Bets</option>
+        <option value="login">Login</option>
+        <option value="errors">Errors</option>
+        <option value="system">System</option>
+      </select>
+      <select class="filter-select" id="timeFilter">
+        <option value="today">Today</option>
+        <option value="week">This Week</option>
+        <option value="month">This Month</option>
+        <option value="all">All Time</option>
+      </select>
+    </div>
+    <div class="activity-controls">
+      <button class="clear-btn" id="clearActivityBtn">Clear</button>
+      <button class="pause-btn" id="pauseActivityBtn">Pause</button>
+    </div>
+  </div>
+
+  <div class="activity-log">
+    <div class="log-entry info">
+      <div class="log-time">14:32:15</div>
+      <div class="log-icon">ℹ️</div>
+      <div class="log-message">
+        Successfully placed bet on Arsenal vs Chelsea (Over 2.5) - Stake: €100
+      </div>
+      <div class="log-status">
+        <span class="status-badge success">Success</span>
+      </div>
+    </div>
+
+    <div class="log-entry warning">
+      <div class="log-time">14:28:42</div>
+      <div class="log-icon">⚠️</div>
+      <div class="log-message">
+        Low balance warning on William Hill account - Current: €45.20
+      </div>
+      <div class="log-status">
+        <span class="status-badge warning">Warning</span>
+      </div>
+    </div>
+
+    <div class="log-entry error">
+      <div class="log-time">14:25:18</div>
+      <div class="log-icon">❌</div>
+      <div class="log-message">
+        Failed to place bet on Betfair - Account temporarily suspended
+      </div>
+      <div class="log-status">
+        <span class="status-badge error">Error</span>
+      </div>
+    </div>
+
+    <div class="log-entry info">
+      <div class="log-time">14:20:33</div>
+      <div class="log-icon">✅</div>
+      <div class="log-message">Login successful to 1XBETIT account</div>
+      <div class="log-status">
+        <span class="status-badge success">Success</span>
+      </div>
+    </div>
+
+    <div class="log-entry info">
+      <div class="log-time">14:15:07</div>
+      <div class="log-icon">💰</div>
+      <div class="log-message">
+        Arbitrage opportunity detected: Liverpool vs Man City - Profit: €12.50
+      </div>
+      <div class="log-status">
+        <span class="status-badge success">Success</span>
+      </div>
+    </div>
+
+    <div class="log-entry error">
+      <div class="log-time">14:10:22</div>
+      <div class="log-icon">🔌</div>
+      <div class="log-message">Connection timeout to Paddy Power API</div>
+      <div class="log-status">
+        <span class="status-badge error">Error</span>
+      </div>
+    </div>
+
+    <div class="log-entry info">
+      <div class="log-time">14:05:45</div>
+      <div class="log-icon">🔄</div>
+      <div class="log-message">
+        Odds updated for Tottenham vs Brighton - New odds: 1.95
+      </div>
+      <div class="log-status">
+        <span class="status-badge info">Info</span>
+      </div>
+    </div>
+
+    <div class="log-entry success">
+      <div class="log-time">14:00:12</div>
+      <div class="log-icon">🎯</div>
+      <div class="log-message">
+        Bet won on Chelsea vs Arsenal (Both Teams Score) - Profit: €75
+      </div>
+      <div class="log-status">
+        <span class="status-badge success">Success</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="activity-stats">
+    <div class="stat-item">
+      <div class="stat-label">Total Activities</div>
+      <div class="stat-value">1,247</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-label">Success Rate</div>
+      <div class="stat-value">94.2%</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-label">Error Rate</div>
+      <div class="stat-value">5.8%</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-label">Avg Response Time</div>
+      <div class="stat-value">1.2s</div>
+    </div>
+  </div>
+</div>

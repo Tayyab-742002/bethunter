@@ -1,0 +1,203 @@
+<!-- Proxies Tab Component -->
+<div class="proxies-component">
+  <div class="proxies-header">
+    <div class="proxies-controls">
+      <button class="add-proxy-btn" id="addProxyBtn">Add Proxy</button>
+      <button class="test-all-btn" id="testAllBtn">Test All</button>
+      <button class="import-proxies-btn" id="importProxiesBtn">Import</button>
+    </div>
+    <div class="proxies-filters">
+      <select class="filter-select" id="proxyStatusFilter">
+        <option value="all">All Status</option>
+        <option value="active">Active</option>
+        <option value="inactive">Inactive</option>
+        <option value="testing">Testing</option>
+        <option value="failed">Failed</option>
+      </select>
+      <select class="filter-select" id="proxyTypeFilter">
+        <option value="all">All Types</option>
+        <option value="http">HTTP</option>
+        <option value="https">HTTPS</option>
+        <option value="socks4">SOCKS4</option>
+        <option value="socks5">SOCKS5</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="proxies-list">
+    <div class="proxy-item active">
+      <div class="proxy-header">
+        <div class="proxy-info">
+          <h4 class="proxy-name">Proxy Server 1</h4>
+          <span class="proxy-type">HTTP</span>
+        </div>
+        <div class="proxy-status">
+          <span class="status-badge active">Active</span>
+        </div>
+        <div class="proxy-actions">
+          <button class="action-btn test-btn" title="Test">🧪</button>
+          <button class="action-btn edit-btn" title="Edit">✏️</button>
+          <button class="action-btn delete-btn" title="Delete">🗑️</button>
+        </div>
+      </div>
+      <div class="proxy-details">
+        <div class="detail-row">
+          <span class="detail-label">Address:</span>
+          <span class="detail-value">192.168.1.100:8080</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Response Time:</span>
+          <span class="detail-value">245ms</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Last Test:</span>
+          <span class="detail-value">14:30:15</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Success Rate:</span>
+          <span class="detail-value">98.5%</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Bookies:</span>
+          <span class="detail-value">Bet365, William Hill</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proxy-item active">
+      <div class="proxy-header">
+        <div class="proxy-info">
+          <h4 class="proxy-name">Proxy Server 2</h4>
+          <span class="proxy-type">SOCKS5</span>
+        </div>
+        <div class="proxy-status">
+          <span class="status-badge active">Active</span>
+        </div>
+        <div class="proxy-actions">
+          <button class="action-btn test-btn" title="Test">🧪</button>
+          <button class="action-btn edit-btn" title="Edit">✏️</button>
+          <button class="action-btn delete-btn" title="Delete">🗑️</button>
+        </div>
+      </div>
+      <div class="proxy-details">
+        <div class="detail-row">
+          <span class="detail-label">Address:</span>
+          <span class="detail-value">10.0.0.50:1080</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Response Time:</span>
+          <span class="detail-value">189ms</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Last Test:</span>
+          <span class="detail-value">14:28:42</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Success Rate:</span>
+          <span class="detail-value">99.2%</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Bookies:</span>
+          <span class="detail-value">Betfair, Unibet</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proxy-item testing">
+      <div class="proxy-header">
+        <div class="proxy-info">
+          <h4 class="proxy-name">Proxy Server 3</h4>
+          <span class="proxy-type">HTTPS</span>
+        </div>
+        <div class="proxy-status">
+          <span class="status-badge testing">Testing</span>
+        </div>
+        <div class="proxy-actions">
+          <button class="action-btn test-btn" title="Test">🧪</button>
+          <button class="action-btn edit-btn" title="Edit">✏️</button>
+          <button class="action-btn delete-btn" title="Delete">🗑️</button>
+        </div>
+      </div>
+      <div class="proxy-details">
+        <div class="detail-row">
+          <span class="detail-label">Address:</span>
+          <span class="detail-value">172.16.0.25:3128</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Response Time:</span>
+          <span class="detail-value">Testing...</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Last Test:</span>
+          <span class="detail-value">In Progress</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Success Rate:</span>
+          <span class="detail-value">-</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Bookies:</span>
+          <span class="detail-value">Not assigned</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="proxy-item failed">
+      <div class="proxy-header">
+        <div class="proxy-info">
+          <h4 class="proxy-name">Proxy Server 4</h4>
+          <span class="proxy-type">SOCKS4</span>
+        </div>
+        <div class="proxy-status">
+          <span class="status-badge failed">Failed</span>
+        </div>
+        <div class="proxy-actions">
+          <button class="action-btn test-btn" title="Test">🧪</button>
+          <button class="action-btn edit-btn" title="Edit">✏️</button>
+          <button class="action-btn delete-btn" title="Delete">🗑️</button>
+        </div>
+      </div>
+      <div class="proxy-details">
+        <div class="detail-row">
+          <span class="detail-label">Address:</span>
+          <span class="detail-value">203.0.113.10:1080</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Response Time:</span>
+          <span class="detail-value">Timeout</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Last Test:</span>
+          <span class="detail-value">14:25:18</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Success Rate:</span>
+          <span class="detail-value">0%</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-label">Error:</span>
+          <span class="detail-value">Connection timeout</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="proxies-summary">
+    <div class="summary-card">
+      <h4>Total Proxies</h4>
+      <span class="summary-value">8</span>
+    </div>
+    <div class="summary-card">
+      <h4>Active</h4>
+      <span class="summary-value">5</span>
+    </div>
+    <div class="summary-card">
+      <h4>Testing</h4>
+      <span class="summary-value">1</span>
+    </div>
+    <div class="summary-card">
+      <h4>Failed</h4>
+      <span class="summary-value">2</span>
+    </div>
+  </div>
+</div>
